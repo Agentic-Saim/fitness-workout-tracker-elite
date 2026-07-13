@@ -1,4 +1,4 @@
-# fitness-workout-tracker-elite
+﻿# fitness-workout-tracker-elite
 
 A comprehensive fitness and workout logging application designed to help users track their progress, manage exercises, and achieve their health goals. Built with Django and React, this app provides an "elite" experience for managing your fitness journey.
 
@@ -31,8 +31,8 @@ A comprehensive fitness and workout logging application designed to help users t
 
 ## Author & Contact
 
-- **Author:** Muhammad Shamim
-- **GitHub:** [@m-shamim09](https://github.com/m-shamim09)
-- **Email:** [mshamim.work@gmail.com](mailto:mshamim.work@gmail.com)
-- **Profile:** https://github.com/m-shamim09
+- **Author:** Agentic Saim
+- **GitHub:** [@agentic-saim09](https://github.com/agentic-saim09)
+- **Email:** [agenticsaim.work@gmail.com](mailto:agenticsaim.work@gmail.com)
+- **Profile:** https://github.com/agentic-saim09
 
